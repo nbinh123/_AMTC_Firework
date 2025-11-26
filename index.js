@@ -456,7 +456,7 @@ setInterval(() => {
 
         fireworks.push(new Firework(x, y, settings.launchMode));
     }
-}, 800);
+}, 1300);
 
 // Click to launch
 fireworksCanvas.addEventListener('click', (e) => {
